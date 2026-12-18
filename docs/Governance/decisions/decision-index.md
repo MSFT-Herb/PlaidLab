@@ -7,3 +7,4 @@
 | ID | Date | Category | Title | Status | Record |
 |----|------|----------|-------|--------|--------|
 | DEC-001 | 2026-12-18 | Governance | Workspace Tier Selection | Active | [decision-log.md](decision-log.md) |
+| DEC-002 | 2026-12-18 | Process | Approve objective-discovery source conversion scope | Active | [decision-log.md](decision-log.md) |

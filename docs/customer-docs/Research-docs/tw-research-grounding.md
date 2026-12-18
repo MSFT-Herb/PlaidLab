@@ -34,9 +34,9 @@
 
 - [GAP] Latest performance, last-four-quarter results, budget changes, and substantive strategic-plan or oversight findings.
 - [GAP] Verified AI use cases, international/IRS analogues, outcome metrics, and applicable detailed AI/legal controls.
-- [GAP] Internal estate, engagement sponsor/attendees, timeline, acceptance criteria, and explicit engagement objective pending local-source discovery.
+- [GAP] Internal estate, named engagement sponsor/attendees, measurable acceptance targets, actual start, and contracted capacity remain unconfirmed. The subsequent local SOW extraction identifies an estimated 24-week horizon and the proposed MVP objective; see the [objective summary](../Objective/objective-summary.md). These are local customer-document findings, not claims from public research.
 - The delegate retrieved four pages; State Auditor and OECD fetches did not run because its retrieval-call budget was exhausted. No findings from those unfetched sources are asserted.
 
 ## Objective Discovery Handoff
 
-Proceed immediately to objective discovery using the saved profile and this populated grounding as secondary context. Read authorized customer objective documents first; do not promote research hypotheses into commitments. Inventory every actual customer-input subfolder, distinguish missing evidence from requirements, and present the conversion plan for human approval before Gherkin extraction. No ring gate or objective approval is implied by completion of this research pass.
+Objective discovery started in the same agent turn after research-artifact verification. The owner approved the source-conversion plan (decision-log DEC-002), and the parent saved the [narrative](../Objective/program-narrative.md), [objective summary](../Objective/objective-summary.md), source-traceable features, and candidate Mermaid views. Public research remains secondary to explicit SOW intent. Canonical-objective validation is pending; no ring gate or architecture approval is implied by research completion or source extraction.
