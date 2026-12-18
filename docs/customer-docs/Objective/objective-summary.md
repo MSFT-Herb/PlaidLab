@@ -1,10 +1,11 @@
-# FTB MVP: Proposed Objective and Conversion Traceability
+# FTB MVP: Validated Objective and Conversion Traceability
 
-**Status:** Awaiting owner validation; not canonical or gate-approved
+**Status:** Canonical owner-validated objective with documented open issues; not gate-approved
 **Prepared:** 2026-12-18
 **Approved conversion scope:** DEC-002 in the [decision index](../../Governance/decisions/decision-index.md); approval authorizes extraction, not implementation or a ring transition.
+**Objective validation:** DEC-003, 2026-12-18. Owner response: "Validate as accurate with the listed open issues"; adjustments: "None".
 
-## Proposed Objective
+## Validated Objective
 
 Within agreed fixed delivery capacity and an estimated twenty-four-week horizon, deliver the prioritized foundations of a secure, governed Azure Lakehouse MVP for FTB: approved SQL Server ingestion within three sources and thirty entities; medallion processing and trusted analytical assets; prioritized fraud-analysis datasets; up to three Power BI dashboards; and automated, observable operations. Agree measurable criteria and customer prerequisites in Sprint 0. Preserve variable scope and exclusions; future AI readiness does not commit to deployed AI.
 
@@ -24,7 +25,7 @@ The SOW was read in full as extracted text. Its graphical timeline was not visua
 
 ## Requirements
 
-All rows below are proposed extracted requirements. SOW-targeted epics remain backlog candidates subject to prioritization and capacity, not guaranteed deliverables. Tags map to scenarios in the linked feature files.
+All rows below belong to the owner-validated objective extraction. SOW-targeted epics remain backlog candidates subject to prioritization and capacity, not guaranteed deliverables. Unresolved acceptance targets still require agreement. Tags map to scenarios in the linked feature files.
 
 | ID / scenario tag | Requirement | Source | Priority | Gherkin feature |
 | --- | --- | --- | --- | --- |
@@ -166,4 +167,5 @@ Skipped: Lattice is explicitly disabled by the objective-discovery prompt, and t
 - Conversion plan approved and applied. Narrative, two feature files, and candidate static/dynamic Mermaid views produced.
 - Gherkin specifies intended acceptance behavior and unresolved discovery questions; it is not an implemented test suite.
 - Candidate diagrams depict source constraints only. No architecture decision, ADR, WBS, IMS, development authorization, security signoff or ring exit is implied.
-- **Pending:** Owner validates or corrects this objective. Architecture/security review, required alternatives/brainstorming, threat modeling, and all other Ring 0 exit controls remain outstanding before any ring transition.
+- **Completed:** Owner validated the objective with the documented open issues and no adjustments, recorded as DEC-003. Research-artifact verification and objective discovery are complete; the pending TW research marker can be retired.
+- **Pending:** Architecture/security review, required alternatives/brainstorming, threat modeling, and all other Ring 0 exit controls remain outstanding before any ring transition. Objective validation does not accept a technical design or authorize implementation.

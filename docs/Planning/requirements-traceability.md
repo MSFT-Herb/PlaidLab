@@ -7,6 +7,8 @@
 
 **Last Updated:** 2026-12-18
 
+**FTB objective validation:** DEC-003 validates the extracted objective with its documented open issues. FTB rows marked Proposed remain capacity-prioritized backlog candidates, not implementation commitments or passing-test evidence.
+
 | Req ID | Governance Source | Control | Grounding Source | Feature | Plan Ref | Work Package | Evidence | Status |
 |--------|-------------------|---------|------------------|---------|----------|--------------|----------|--------|
 | REQ-001 | governance | [Decision traceability mandatory](.github/skills/decision-traceability.md) | — | — | — | — | — | Mapped |
@@ -21,7 +23,7 @@
 | REQ-010 | — | — | [Import — 2026-12-18](docs/customer-docs/Import-2026-12-18) | — | — | — | — | Imported |
 | REQ-011 | — | — | [Objective / Requirements](docs/customer-docs/Objective-Requirements) | — | — | — | — | Imported |
 | REQ-012 | — | — | [Research Documents](docs/customer-docs/Research-Documents) | — | — | — | — | Imported |
-| REQ-FTB-001 | Customer SOW 1.1-1.3 | Desired outcomes and variable scope | [SOW](../customer-docs/Objective/FINAL%20SOW-Agile-CA-FTB-Data-Estate-Modernization%20%281%29.pdf) | [@REQ-FTB-001](../../specs/features/Objective-FTB-Data-Estate-Modernization.feature) | — | — | [Proposed summary](../customer-docs/Objective/objective-summary.md) | Proposed; objective validation pending |
+| REQ-FTB-001 | Customer SOW 1.1-1.3 | Desired outcomes and variable scope | [SOW](../customer-docs/Objective/FINAL%20SOW-Agile-CA-FTB-Data-Estate-Modernization%20%281%29.pdf) | [@REQ-FTB-001](../../specs/features/Objective-FTB-Data-Estate-Modernization.feature) | — | — | [Validated objective](../customer-docs/Objective/objective-summary.md) | Objective validated; backlog acceptance pending |
 | REQ-FTB-002 | Customer SOW 1.1, 1.3 | Lakehouse foundation | [SOW](../customer-docs/Objective/FINAL%20SOW-Agile-CA-FTB-Data-Estate-Modernization%20%281%29.pdf) | [@REQ-FTB-002](../../specs/features/Objective-FTB-Data-Estate-Modernization.feature) | — | — | — | Proposed |
 | REQ-FTB-003 | Customer SOW 1.3 | Approved ingestion, 3-source / 30-entity cap | [SOW](../customer-docs/Objective/FINAL%20SOW-Agile-CA-FTB-Data-Estate-Modernization%20%281%29.pdf) | [@REQ-FTB-003](../../specs/features/Objective-FTB-Data-Estate-Modernization.feature) | — | — | — | Proposed |
 | REQ-FTB-004 | Customer SOW 1.3 | Prioritized medallion transformations and validation | [SOW](../customer-docs/Objective/FINAL%20SOW-Agile-CA-FTB-Data-Estate-Modernization%20%281%29.pdf) | [@REQ-FTB-004](../../specs/features/Objective-FTB-Data-Estate-Modernization.feature) | — | — | — | Proposed |

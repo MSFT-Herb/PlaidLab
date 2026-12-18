@@ -39,4 +39,4 @@
 
 ## Objective Discovery Handoff
 
-Objective discovery started in the same agent turn after research-artifact verification. The owner approved the source-conversion plan (decision-log DEC-002), and the parent saved the [narrative](../Objective/program-narrative.md), [objective summary](../Objective/objective-summary.md), source-traceable features, and candidate Mermaid views. Public research remains secondary to explicit SOW intent. Canonical-objective validation is pending; no ring gate or architecture approval is implied by research completion or source extraction.
+Objective discovery started in the same agent turn after research-artifact verification. The owner approved the source-conversion plan (decision-log DEC-002), and the parent saved the [narrative](../Objective/program-narrative.md), [objective summary](../Objective/objective-summary.md), source-traceable features, and candidate Mermaid views. The owner subsequently validated the objective with its listed open issues and no adjustments (DEC-003). Public research remains secondary to explicit SOW intent. The research handoff is complete; no ring gate or architecture approval is implied.

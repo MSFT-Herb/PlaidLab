@@ -46,3 +46,24 @@
 | **Reasoning** | Prioritize explicit customer intent over secondary public context. Preserve capacity limits and unresolved issues. |
 
 ---
+
+### DEC-003: Validate FTB program objective with documented open issues
+
+| Field | Value |
+| --- | --- |
+| **ID** | DEC-003 |
+| **Date** | 2026-12-18 |
+| **Category** | Scope |
+| **Decision** | Owner validates the extracted FTB MVP objective as accurate with the listed open issues, with no adjustments. The narrative, objective summary and source-linked acceptance specifications become the validated objective baseline; targeted backlog items remain subject to capacity, prioritization and acceptance-detail agreement. |
+| **Policy** | .github/prompts/objective-discovery.prompt.md Step 6; .github/skills/decision-traceability.md; Human-in-the-Loop configuration. |
+| **Authority** | Workspace Owner via ask_user: Validate as accurate with the listed open issues; adjustments: None. |
+| **Accountability** | Solo Orchestrator maintains the objective baseline and outstanding issues. FTB product owner and delivery roles must confirm unresolved delivery criteria and priorities through authorized planning. |
+| **Context** | Explicit objective validation only. Candidate diagrams remain pending architecture review; no ADR, implementation plan, budget, production deployment, risk acceptance or Ring 0 exit is approved. |
+| **Alternatives** | Request adjustments before validation. Owner validated the objective with documented gaps unchanged. |
+| **Consequences** | Objective-discovery handoff can be recorded. Required architecture/security/alternatives/gate work remains outstanding; no ring transition occurs. |
+| **Status** | Active |
+| **Linked Artifacts** | docs/customer-docs/Objective/program-narrative.md; docs/customer-docs/Objective/objective-summary.md; specs/features/Objective-FTB-Data-Estate-Modernization.feature; specs/features/Research-docs-tw-research-grounding.feature; docs/Architecture/ftb-objective-views.md |
+| **Reasoning** | Owner reviewed the summarized objective, all 22 requirements, constraints, metrics, goals, open issues and applied conversion decisions. |
+| **Invalidation** | Changed source evidence, corrected scope interpretation or owner-directed objective changes require renewed validation. |
+
+---

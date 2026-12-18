@@ -368,3 +368,35 @@
 **Git:** Research committed locally d6b0d17. Pull blocked by initial unstaged changes; push unavailable because no remote is configured. Existing trace/checkpoint changes preserved.
 
 ---
+
+## 2026-12-18T17:07:07 | DEC-006 | Ring-0 | @objective-discovery
+
+**Type:** DECISION
+**Decision:** Owner validated the canonical FTB objective with the listed open issues and no adjustments. Decision-log DEC-003 records the validation; narrative, summary and feature status updated.
+**Policy:** .github/prompts/objective-discovery.prompt.md Step 6; .github/skills/decision-traceability.md.
+**Authority:** Workspace Owner via ask_user: Validate as accurate with the listed open issues; adjustments None.
+**Accountability:** Solo Orchestrator maintains the validated source extraction and unresolved issues; FTB product owner and delivery roles confirm future criteria and priorities.
+**Scope:** Objective validation only; no architecture/ADR, implementation plan, risk acceptance or ring transition. Research marker retired only after required profile/grounding verification and completed objective discovery.
+
+---
+
+## 2026-12-18T17:07:24 | WORK-012 | Ring-0 | @objective-discovery
+
+**Type:** WORK
+**Summary:** Objective discovery complete and handoff inputs ready: owner validated objective with open issues (decision-log DEC-003); canonical narrative/summary, 22 traced requirements, 49 source scenarios (59 expanded cases), and 4 candidate Mermaid views saved and checked.
+**Artifacts:** docs/customer-docs/Objective/program-narrative.md; docs/customer-docs/Objective/objective-summary.md; specs/features/Objective-FTB-Data-Estate-Modernization.feature; specs/features/Research-docs-tw-research-grounding.feature; docs/Architecture/ftb-objective-views.md; docs/Planning/requirements-traceability.md
+**Verification:** Final checks confirm owner-validation status, retained scenario count, valid local links, nonempty profile/populated grounding, removed research marker and cleaned temporary PDF text. Structural validation only; no implementation/test pass claimed.
+**Checkpoint:** Retired .github/.pending-tw-research after required research artifacts were verified and objective discovery completed, not merely on chat opening or dispatch.
+**Handoff:** Remain in Ring 0. Open issues and independent architecture/security/alternatives/threat-model/gate work remain outstanding. No Ring 1 transition or implementation authorization.
+**Cost:** Two governed read-only passes; extension estimated USD 0.337812 + USD 0.168502 = USD 0.506314, estimates not actual billing.
+
+---
+
+## 2026-12-18T17:07:37 | NOTE-016 | Ring-0 | @solo-orchestrator
+
+**Type:** NOTE
+**Summary:** Session completed public-source TW research and objective discovery end-to-end, including owner-approved conversion and validated objective. Research limitations and delivery ambiguities are documented, not guessed away. Parent wrote all artifacts; read-only delegates made no workspace changes.
+**Persistence:** Research and extraction committed locally; final approval/checkpoint records being committed with the handoff. No configured remote permits push. Initial pull was blocked by unstaged workspace changes; unrelated trace files were preserved.
+**Next:** Use validated objective and documented issues for remaining authorized Ring 0 work; do not rerun research merely because a new chat opens, and do not infer a passed ring gate.
+
+---

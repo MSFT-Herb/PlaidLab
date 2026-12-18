@@ -1,4 +1,4 @@
-@research-context @proposed
+@research-context @objective-validated
 Feature: Evidence-bounded FTB research context for objective discovery
   As the engagement owner
   I want public research distinguished from customer commitments

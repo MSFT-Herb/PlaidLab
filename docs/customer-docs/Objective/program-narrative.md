@@ -1,8 +1,9 @@
 # FTB Modern Data and Analytics Platform MVP: Program Narrative
 
-**Status:** Proposed objective; awaiting owner validation, not a ring-gate approval
+**Status:** Owner-validated objective with documented open issues; not a ring-gate approval
 **Prepared:** 2026-12-18
 **Conversion approval:** DEC-002 in the [decision index](../../Governance/decisions/decision-index.md); owner approved the standard source-conversion plan without changes.
+**Objective validation:** DEC-003; owner validated the objective as accurate with the listed open issues and no adjustments on 2026-12-18.
 
 ## Customer Need and Intended Value
 
@@ -41,8 +42,8 @@ Sources: SOW sections 1.3-1.4, 2.1-2.3, 5.3-5.5; [workspace accessibility expect
 
 The populated [TW grounding](../Research-docs/tw-research-grounding.md) supports FTB's public service, compliance, privacy/security, and accountability context. The researcher verified report listings but did not read the strategic-plan or SLAA contents or establish FTB-specific AI deployments, current operating metrics, or international analogues. Global is the requested research lens, not an approved deployment geography. Research gaps remain gaps and do not override the SOW.
 
-## Proposed Objective for Validation
+## Validated Objective
 
 Within agreed fixed delivery capacity and an estimated twenty-four-week horizon, establish and operationalize the prioritized foundations of a secure, governed Azure Lakehouse MVP for FTB: ingest approved SQL Server data within the stated source/entity caps; transform and govern trusted analytical assets; enable prioritized fraud-analysis datasets and capped reporting; and provide automated delivery and observable operations. Confirm measurable acceptance criteria, customer prerequisites, exclusions, and backlog priorities in Sprint 0. Future AI readiness is an objective, not a commitment to deploy AI.
 
-The [objective summary](./objective-summary.md) and its source-linked Gherkin define the proposed extraction. Owner validation remains outstanding. No technical alternatives have been selected, no ADR accepted, and no ring transition authorized.
+The [objective summary](./objective-summary.md) and its source-linked Gherkin define the validated objective extraction, with unresolved criteria retained. No technical alternatives have been selected, no ADR accepted, and no ring transition authorized.

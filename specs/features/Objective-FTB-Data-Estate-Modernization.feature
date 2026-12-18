@@ -1,4 +1,4 @@
-@objective @source-sow @proposed
+@objective @source-sow @objective-validated
 Feature: Capacity-limited FTB modern data and analytics MVP
   As the FTB product owner
   I want prioritized governed analytics capabilities within agreed capacity
@@ -7,7 +7,7 @@ Feature: Capacity-limited FTB modern data and analytics MVP
   # Source: docs/customer-docs/Objective/FINAL SOW-Agile-CA-FTB-Data-Estate-Modernization (1).pdf
   # Source version: 1.2, August 31 2026; printed pages 1-23, PDF pages 4-26
   # Priority: High; conversion scope approved in decision-log DEC-002
-  # These are proposed acceptance specifications, not executed tests.
+  # These specify the validated objective, not executed tests or a fixed backlog.
   # No step definitions or platform implementation exist yet.
   # @discovery scenarios capture unresolved criteria, not invented product behavior.
   # @workspace-policy scenarios identify policy provenance distinct from SOW terms.
