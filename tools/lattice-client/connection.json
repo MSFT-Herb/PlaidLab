@@ -1,0 +1,9 @@
+{
+  "endpoint": "https://latticeprd01-func.azurewebsites.net",
+  "tenantId": "72f988bf-86f1-41af-91ab-2d7cd011db47",
+  "subscriptionId": "c61aa636-5c8e-47ea-9154-8d0cc1a67cef",
+  "authMode": "entra-bearer",
+  "dlpPolicyId": "571b2baf-2847-e3fc-ba03-f5189222750a",
+  "audience": "api://9ffe1a52-4402-4e63-abbb-17a24c687b99",
+  "scope": "api://9ffe1a52-4402-4e63-abbb-17a24c687b99/Lattice.Query"
+}

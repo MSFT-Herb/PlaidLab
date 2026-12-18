@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "node ./tools/protected-paths/protected-paths-hook.cjs",
+        "cwd": ".",
+        "timeout": 5
+      }
+    ]
+  }
+}

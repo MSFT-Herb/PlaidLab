@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "models": [
+    "claude-sonnet-5.5",
+    "gpt-6.1-sol",
+    "gemini-4-argon",
+    "grok-4.7",
+    "gpt-5.6-terra",
+    "claude-sonnet-5",
+    "gemini-3.8-flash",
+    "mai-code-1.1-flash"
+  ],
+  "brainstormCount": 3,
+  "maxOutputTokens": 16000,
+  "confirmAboveUsd": 1,
+  "stopAboveUsdPerSession": 5,
+  "maxTurns": 3,
+  "maxToolCalls": 4,
+  "prices": {},
+  "agents": [
+    {"id":"brainstorm","file":"planner.md","taskType":"brainstorm","tools":[]},
+    {"id":"architect-reviewer","file":"architect-reviewer.md","taskType":"review","tools":[]},
+    {"id":"code-reviewer","file":"code-reviewer.md","taskType":"review","tools":[]},
+    {"id":"plan-reviewer","file":"plan-reviewer.md","taskType":"review","tools":[]},
+    {"id":"security-reviewer","file":"security-reviewer.md","taskType":"review","tools":[]},
+    {"id":"test-reviewer","file":"test-reviewer.md","taskType":"review","tools":[]},
+    {"id":"solo-orchestrator","file":"solo-orchestrator.md","taskType":"implementation","tools":["copilot_readFile","copilot_findFiles","copilot_findTextInFiles","copilot_listDirectory","copilot_replaceString","copilot_multiReplaceString","copilot_createFile","copilot_applyPatch"]},
+    {"id":"test-engineer","file":"test-engineer.md","taskType":"implementation","tools":["copilot_readFile","copilot_findFiles","copilot_findTextInFiles","copilot_listDirectory","copilot_replaceString","copilot_multiReplaceString","copilot_createFile","copilot_applyPatch"]},
+    {"id":"document-manager","file":"document-manager.md","taskType":"documentation","tools":["copilot_readFile","copilot_createFile","copilot_applyPatch"]},
+    {"id":"trace-collector","file":"trace-collector.md","taskType":"documentation","tools":["copilot_readFile","copilot_createFile","copilot_applyPatch"]},
+    {"id":"lattice-connector","file":"lattice-connector.md","taskType":"analysis","tools":["copilot_fetchWebPage"]},
+    {"id":"model-selector","file":"model-selector.md","taskType":"analysis","tools":["copilot_fetchWebPage"]},
+    {"id":"planner","file":"planner.md","taskType":"analysis","tools":["copilot_readFile","copilot_findFiles","copilot_findTextInFiles","copilot_listDirectory","copilot_fetchWebPage"]},
+    {"id":"team-lead","file":"team-lead.md","taskType":"analysis","tools":["copilot_fetchWebPage"]},
+    {"id":"tech-debt","file":"tech-debt.md","taskType":"analysis","tools":["copilot_fetchWebPage"]},
+    {"id":"test-manager","file":"test-manager.md","taskType":"analysis","tools":["copilot_fetchWebPage"]},
+    {"id":"ui-ux-designer","file":"ui-ux-designer.md","taskType":"analysis","tools":["copilot_fetchWebPage"]}
+  ]
+}

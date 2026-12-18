@@ -1,0 +1,34 @@
+# BEGIN Technical Workspace managed entries
+bin/
+obj/
+dist/
+build/
+node_modules/
+packages/
+.venv/
+__pycache__/
+.idea/
+*.suo
+*.user
+*.vs/
+*.env
+.env.*
+!*.env.example
+.DS_Store
+Thumbs.db
+*.log
+logs/
+.agent-workspace/
+.*.lock
+*.tmp-*
+.vscode/mcp.json
+!.vscode/mcp.json.example
+docs/Planning/memory/profile.json
+docs/Planning/memory/interaction-records.jsonl
+!docs/Planning/memory/interaction-records.example.jsonl
+# Extension-managed governance files (synced from the extension)
+.github/agents/
+.github/skills/
+.github/prompts/*
+!.github/prompts/objective-discovery.prompt.md
+# END Technical Workspace managed entries

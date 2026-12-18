@@ -1,0 +1,39 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Agents: Workspace Startup",
+      "type": "shell",
+      "command": "if command -v pwsh >/dev/null 2>&1; then pwsh -NoProfile -Command \"exit 0\" >/dev/null 2>&1; pwsh_exit_code=$?; if [ \"$pwsh_exit_code\" -eq 0 ]; then pwsh -NoProfile -File .github/scripts/workspace-startup.ps1; else echo \"PowerShell 7 (pwsh) is installed but did not start (exit code $pwsh_exit_code). Reinstall or upgrade it (for example: brew upgrade powershell, or https://aka.ms/powershell), then run .github/scripts/workspace-startup.ps1.\"; fi; else echo 'PowerShell 7 (pwsh) is not installed. Install it from https://aka.ms/powershell, then run .github/scripts/workspace-startup.ps1.'; fi",
+      "windows": {
+        "command": "if (Get-Command pwsh -ErrorAction SilentlyContinue) { pwsh -NoProfile -Command \"exit 0\" *> $null; $pwshExitCode = $LASTEXITCODE; if ($pwshExitCode -eq 0) { pwsh -NoProfile -File .github/scripts/workspace-startup.ps1 } else { Write-Host \"PowerShell 7 (pwsh) is installed but did not start (exit code $pwshExitCode). Reinstall or upgrade it (for example: brew upgrade powershell, or https://aka.ms/powershell), then run .github/scripts/workspace-startup.ps1.\" } } else { Write-Host 'PowerShell 7 (pwsh) is not installed. Install it from https://aka.ms/powershell, then run .github/scripts/workspace-startup.ps1.' }",
+        "options": {
+          "shell": {
+            "executable": "powershell.exe",
+            "args": [
+              "-NoProfile",
+              "-Command"
+            ]
+          }
+        }
+      },
+      "options": {
+        "shell": {
+          "executable": "/bin/sh",
+          "args": [
+            "-c"
+          ]
+        }
+      },
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "echo": false
+      },
+      "problemMatcher": []
+    }
+  ]
+}
