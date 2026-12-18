@@ -1,0 +1,11 @@
+{
+  "sessionId": "2f40646f-0db6-4ac8-8de8-1583fd1afcb0",
+  "traceId": "trace-2f40646f-2026-12-18",
+  "startedAt": "2026-12-18T16:33:54.201Z",
+  "eventCount": 29,
+  "agents": [],
+  "rings": [],
+  "traceFile": "trace.jsonl",
+  "errors": 0,
+  "warnings": 0
+}
